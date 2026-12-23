@@ -120,6 +120,22 @@
   .notice li:first-child{border-top:0}
   .notice time{color:var(--amber);font-weight:700;font-size:.9rem;flex:none;padding-top:2px}
 
+  /* soliloquy */
+  .soliloquy{
+    margin-top:44px;background:var(--amber-soft);border:1px solid var(--line);
+    border-radius:18px;padding:26px 30px;position:relative;
+  }
+  .soliloquy-head{
+    display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:10px;
+  }
+  .soliloquy h2{font-size:1.3rem}
+  .soliloquy time{color:var(--amber);font-weight:700;font-size:.9rem}
+  .soliloquy-text{
+    margin:0;font-family:var(--serif);font-size:clamp(1.25rem,3vw,1.6rem);
+    line-height:1.7;letter-spacing:.03em;
+  }
+  @media (max-width:640px){.soliloquy{padding:22px}}
+
   /* comments */
   .comments{
     margin-top:44px;background:var(--surface);border:1px solid var(--line);
@@ -350,6 +366,15 @@
           <span class="go">棚を見る →</span>
         </span>
       </button>
+    </div>
+
+    <!-- 独り言：下の soliloquy-text の中身と日付を書き換えると更新できます -->
+    <div class="soliloquy">
+      <div class="soliloquy-head">
+        <h2>独り言</h2>
+        <time datetime="2026-12-23">2026年12月23日</time>
+      </div>
+      <p class="soliloquy-text">ホームページ、できました。</p>
     </div>
 
     <div class="notice">
