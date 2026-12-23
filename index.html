@@ -166,6 +166,17 @@
   .credit-figure h4{
     font-family:var(--serif);font-size:1rem;line-height:1.45;margin:0;color:var(--ink);
   }
+  .contact-line{
+    margin:18px 0 0;padding-top:18px;border-top:1px dashed var(--line);
+    display:flex;align-items:baseline;gap:10px 16px;flex-wrap:wrap;
+  }
+  .contact-line .contact-label{font-family:var(--serif);font-weight:800;color:var(--green);letter-spacing:.04em}
+  .contact-line a{
+    color:var(--green);font-weight:700;text-decoration:none;
+    border-bottom:2px solid var(--amber-soft);overflow-wrap:anywhere;
+    transition:color .2s,border-color .2s;
+  }
+  .contact-line a:hover{color:var(--green2);border-bottom-color:var(--amber)}
   @media (max-width:640px){
     .soliloquy{padding:22px}
     .credit-row{flex-direction:column;align-items:stretch;gap:16px}
@@ -423,6 +434,7 @@
           <figcaption><h4>チャッピーの自己イメージ</h4></figcaption>
         </figure>
       </div>
+      <p class="contact-line"><span class="contact-label">ご連絡はこちらへ</span><a href="mailto:u.ma.room8287@gmail.com">u.ma.room8287@gmail.com</a></p>
     </div>
 
     <div class="notice">
