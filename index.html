@@ -120,6 +120,20 @@
   .notice li:first-child{border-top:0}
   .notice time{color:var(--amber);font-weight:700;font-size:.9rem;flex:none;padding-top:2px}
 
+  /* comments */
+  .comments{
+    margin-top:44px;background:var(--surface);border:1px solid var(--line);
+    border-radius:18px;padding:24px 28px;
+  }
+  .comments h2{font-size:1.3rem;margin-bottom:8px}
+  .comments .comments-lead{color:var(--muted);margin:0 0 18px;font-size:.96rem}
+  .hcb-wrap{
+    background:#fff;color:#222;border:1px solid var(--line);
+    border-radius:12px;padding:18px 20px;overflow-wrap:break-word;
+  }
+  .hcb-wrap img{max-width:100%}
+  @media (max-width:640px){.comments{padding:20px}.hcb-wrap{padding:14px}}
+
   /* sub pages */
   .page-head{max-width:44em;margin-bottom:30px}
   .page-head h2{font-size:clamp(1.9rem,5vw,2.7rem);letter-spacing:.04em}
@@ -341,11 +355,67 @@
     <div class="notice">
       <h2>お知らせ</h2>
       <ul>
+        <li><time>2026年12月23日</time><span>トップページの下にコメント欄を付けました。アカウントなしで、誰でも書けます。コメントは承認後に表示されます。</span></li>
         <li><time>2026年12月23日</time><span>プログラム配布ページに、完成している小物4つ（カウントダウンタイマー、アラーム時計、MP4プレイヤー、CAD-01）を置きました。ダウンロードできます。</span></li>
         <li><time>2026年12月23日</time><span>試しのページ「うーまの部屋」を作りました。まずは見た目の確認用です。</span></li>
         <li><time>制作中</time><span>フリーCADはまだ完成まで時間がかかります。配布はもう少し先の予定です。</span></li>
         <li><time>2026年12月23日</time><span>ショートストーリー三作の本文を載せました。題名を押すと読めます。</span></li>
       </ul>
+    </div>
+
+    <div class="comments" id="comments">
+      <h2>コメント</h2>
+      <p class="comments-lead">アカウントなしで、誰でも書けます。いただいたコメントは、承認後に表示されます。</p>
+      <div class="hcb-wrap">
+<!-- 日本語表示設定（公式Localization方式） -->
+<script>
+hcb_user = {
+  PAGE: "https://u-ma-room.github.io/",
+  RELATIVE_DATES: true,
+  comments_header: "コメント",
+  name_label: "名前（任意）",
+  content_label: "コメントを入力してください",
+  submit: "送信",
+  logout_link: "<img title=\"ログアウト\" src=\"https://www.htmlcommentbox.com/static/images/door_out.png\" alt=\"[icon]\" class=\"hcb-icon hcb-door-out\"/>",
+  admin_link: "<img src=\"https://www.htmlcommentbox.com/static/images/door_in.png\" alt=\"[icon]\" class=\"hcb-icon hcb-door-in\"/>",
+  no_comments_msg: "まだコメントはありません。最初のコメントをどうぞ！",
+  add: "コメントを追加",
+  again: "さらにコメントを投稿する",
+  rss: "<img src=\"https://www.htmlcommentbox.com/static/images/feed.png\" class=\"hcb-icon\" alt=\"rss\"/> ",
+  said: "さんのコメント:",
+  prev_page: "<img src=\"https://www.htmlcommentbox.com/static/images/arrow_left.png\" class=\"hcb-icon\" title=\"前のページ\" alt=\"[left]\"/>",
+  next_page: "<img src=\"https://www.htmlcommentbox.com/static/images/arrow_right.png\" class=\"hcb-icon\" title=\"次のページ\" alt=\"[right]\"/>",
+  showing: "表示中",
+  to: "〜",
+  website_label: "ウェブサイト（任意）",
+  email_label: "メールアドレス",
+  anonymous: "匿名",
+  mod_label: "（管理者）",
+  subscribe: "返信をメールで受け取る",
+  add_image: "画像を追加",
+  are_you_sure: "このコメントを不適切として報告しますか？",
+  reply: "返信",
+  flag: "報告",
+  like: "いいね",
+  date_format: "yyyy年MM月dd日 HH:mm",
+  time_ago: "前",
+  abbr_year: "年",
+  abbr_month: "ヶ月",
+  abbr_week: "週間",
+  abbr_day: "日",
+  abbr_hour: "時間",
+  abbr_minute: "分",
+  abbr_second: "秒",
+  message_length: "コメントは4000文字以内にしてください。",
+  anonymous_name: "匿名ユーザー"
+};
+</script>
+<!-- begin wwww.htmlcommentbox.com -->
+ <div id="HCB_comment_box"><a href="http://www.htmlcommentbox.com">HTML Comment Box</a> is loading comments...</div>
+ <link rel="stylesheet" type="text/css" href="https://www.htmlcommentbox.com/static/skins/bootstrap/twitter-bootstrap.css?v=0" />
+ <script type="text/javascript" id="hcb"> /*<!--*/ if(!window.hcb_user){hcb_user={};} (function(){var s=document.createElement("script"), l=hcb_user.PAGE || (""+window.location).replace(/'/g,"%27"), h="https://www.htmlcommentbox.com";s.setAttribute("type","text/javascript");s.setAttribute("src", h+"/jread?page="+encodeURIComponent(l).replace("+","%2B")+"&mod=%241%24wq1rdBcg%24zVML8%2Fj0VwWw8K7QhM2QY1"+"&opts=16798&num=10&ts=1766457799417");if (typeof s!="undefined") document.getElementsByTagName("head")[0].appendChild(s);})(); /*-->*/ </script>
+<!-- end www.htmlcommentbox.com -->
+      </div>
     </div>
   </section>
 
