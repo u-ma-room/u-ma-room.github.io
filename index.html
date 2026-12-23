@@ -120,6 +120,20 @@
   .notice li:first-child{border-top:0}
   .notice time{color:var(--amber);font-weight:700;font-size:.9rem;flex:none;padding-top:2px}
 
+  /* access counter */
+  .counter{
+    margin-top:44px;background:var(--green);color:var(--on-green);
+    border-radius:18px;padding:22px 28px;text-align:center;
+  }
+  @media (prefers-color-scheme:dark){.counter{background:#1c3a2a;color:#e9f1e6}}
+  .counter[hidden]{display:none}
+  .counter p{margin:0;font-family:var(--serif);font-size:clamp(1.15rem,3vw,1.45rem);letter-spacing:.04em}
+  .counter .count{
+    font-weight:800;color:var(--amber-soft);font-size:1.35em;
+    padding:0 .12em;font-variant-numeric:tabular-nums;
+  }
+  @media (prefers-color-scheme:dark){.counter .count{color:#f3e3bd}}
+
   /* soliloquy */
   .soliloquy{
     margin-top:44px;background:var(--amber-soft);border:1px solid var(--line);
@@ -366,6 +380,11 @@
           <span class="go">棚を見る →</span>
         </span>
       </button>
+    </div>
+
+    <!-- アクセスカウンター：CountAPIで数えています -->
+    <div class="counter" id="access-counter" hidden aria-live="polite">
+      <p>あなたは<span class="count" id="access-counter-value"></span>人目のお客さんです</p>
     </div>
 
     <!-- 独り言：下の soliloquy-text の中身と日付を書き換えると更新できます -->
@@ -1131,6 +1150,21 @@ AI:「いいんですか？少しばかりの希望は完全な絶望よりた�
     });
   }
   show((location.hash || "#home").slice(1), false);
+
+  // アクセスカウンター（取得に失敗したときは何も表示しない）
+  fetch("https://countapi.mileshilliard.com/api/v1/hit/u-ma-room-visits")
+    .then(function(res){
+      if (!res.ok) throw new Error("counter request failed");
+      return res.json();
+    })
+    .then(function(data){
+      var value = data && data.value;
+      if (typeof value !== "number" || !isFinite(value)) return;
+      document.getElementById("access-counter-value").textContent =
+        value.toLocaleString("ja-JP");
+      document.getElementById("access-counter").hidden = false;
+    })
+    .catch(function(){ /* 何も表示しない */ });
 })();
 </script>
 </body>
