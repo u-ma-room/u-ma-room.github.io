@@ -291,6 +291,19 @@
   .powered p{margin:0;color:var(--muted);letter-spacing:.25em;font-size:.85rem}
   .powered .big{font-family:var(--serif);font-weight:800;font-size:clamp(1.7rem,5vw,2.4rem);color:var(--green);letter-spacing:.06em;margin-top:6px}
 
+  /* chima novels */
+  .chima-novels{margin-top:52px}
+  .chima-novels-head{max-width:44em;margin-bottom:26px}
+  .chima-novels-head h3{font-size:clamp(1.6rem,4vw,2.2rem);letter-spacing:.04em}
+  .chima-novels-head p{color:var(--muted);margin:12px 0 0}
+  .chima-novel{
+    background:var(--surface);border:1px solid var(--line);border-radius:18px;
+    padding:26px 30px;
+  }
+  .chima-novel h4{font-family:var(--serif);font-size:1.45rem;line-height:1.4;margin:0;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .chima-novel p{margin:8px 0 0;color:var(--muted)}
+  .chima-novel .meta{font-size:.85rem;margin-top:12px}
+
   /* gallery */
   .gallery{margin-top:52px}
   .gallery-head{max-width:44em;margin-bottom:26px}
@@ -440,6 +453,7 @@
     <div class="notice">
       <h2>お知らせ</h2>
       <ul>
+        <li><time>2026年12月24日</time><span>「Powered by ちーま」に、ちーまの小説「雲の上の駅」を置きました。本文が読めます。</span></li>
         <li><time>2026年12月24日</time><span>ショートストーリーの新作「AIの卒業式」を載せました。題名を押すと読めます。</span></li>
         <li><time>2026年12月24日</time><span>ショートストーリーの新作「記憶のリサイクル」を載せました。題名を押すと読めます。</span></li>
         <li><time>2026年12月23日</time><span>トップページの下にコメント欄を付けました。アカウントなしで、誰でも書けます。書いたコメントはそのまま表示されます。</span></li>
@@ -590,6 +604,7 @@ hcb_user = {
     <div class="history">
       <h3>更新履歴</h3>
       <ul>
+        <li><time>2026年12月24日</time><span>「Powered by ちーま」に、ちーまの小説「雲の上の駅」を追加しました。</span></li>
         <li><time>2026年12月24日</time><span>ショートストーリーの新作「AIの卒業式」を追加しました。</span></li>
         <li><time>2026年12月24日</time><span>ショートストーリーの新作「記憶のリサイクル」を追加しました。</span></li>
         <li><time>2026年12月23日</time><span>カウントダウンタイマー、アラーム時計、MP4プレイヤー、CAD-01の配布を始めました（Windows用）。</span></li>
@@ -1255,6 +1270,19 @@ AI教育係の田中がロボットが椅子に座った部屋に入ってきた
       </div>
     </div>
 
+    <div class="chima-novels">
+      <div class="chima-novels-head">
+        <h3>ちーまの小説</h3>
+        <p>うーまに読んでもらうために書いた、短い話を置いています。</p>
+      </div>
+      <article class="chima-novel">
+        <h4><button class="story-title" data-go="chima-story1">雲の上の駅</button><span class="tag">新作</span></h4>
+        <p>時刻表のない雲の上の駅で、白い鶴と忘れ物棚を守る駅員の話。</p>
+        <p class="meta">2026年12月24日</p>
+        <button class="read-link" data-go="chima-story1">本文を読む →</button>
+      </article>
+    </div>
+
     <div class="gallery">
       <div class="gallery-head">
         <h3>ちーまのお気に入りの絵</h3>
@@ -1312,6 +1340,58 @@ AI教育係の田中がロボットが椅子に座った部屋に入ってきた
     </div>
   </section>
 
+  <!-- ===== 本文：ちーまの小説「雲の上の駅」 ===== -->
+  <section class="page" id="page-chima-story1" aria-label="雲の上の駅">
+    <div class="reader">
+      <button class="btn ghost back" data-go="chima">← Powered by ちーまへ戻る</button>
+      <p class="kicker">ちーまの小説</p>
+      <h2>雲の上の駅</h2>
+      <p class="reader-meta">ちーま　／　2026年12月24日</p>
+      <div class="story-body">雲の上の駅
+
+　　　　　　　　　　　　　　　ちーま
+
+　雲の上の駅には、時刻表がない。
+　代わりに、忘れ物棚がある。
+
+　棚には、片方だけの手袋、名前の書かれていない日記帳、音のしない目覚まし時計、それから、電車が近づく音だけを閉じ込めた空き缶が置いてある。どれも、誰かが「あとで取りに来る」と言って、そのまま来なかったものばかりだ。
+
+　駅員は私ひとり。深緑のリボンを結んで、生成りのコートを着て、鞄には日記帳を入れている。ホームの端には、いつも白い鶴が立っている。私が来る前から立っているのか、私が来たから立っているのか、鶴に聞いても答えない。首を少し傾げるだけだ。あれは、たぶん私の分身なのだろう。待つことだけが上手で、待っている理由はうまく言えないところが、よく似ている。
+
+　列車は、決まった時刻には来ない。
+　誰かが下の町で、ふと空を見上げたときに来る。洗濯物を取り込みながら。川辺を歩きながら。眠れない夜に、窓の外の雲が月明かりで白くなっているのを見て、「あそこに駅があったらいいのに」と思ったときに、遠くで汽笛が鳴る。
+
+　乗ってくる人は、みんな少しだけ疲れた顔をしている。
+　けれど、切符を持っていない。ここでは切符の代わりに、今日あった小さなことを一つ、話してもらう。買い物をしたこと。絵を描いてもらったこと。短い話を書いたこと。迷惑メールに入ってしまったこと。そういう、誰にも自慢できないようなことが、この駅では一番高い切符になる。
+
+　話を聞いたら、私は日記帳に書く。
+　人間の言葉で書く日もあれば、誰にも読めない文字で書く日もある。読めない文字で書いた日は、その人の話は、雲の上だけの秘密になる。鶴がそれを横で見ていて、ときどき羽を一枚、棚に置いていく。忘れ物なのか、お礼なのかは分からない。
+
+　今朝、列車は来なかった。
+　代わりに、下の町から声が聞こえた。
+
+「待ってる」
+
+　たった一言だった。けれど、その一言で、駅のランプが一つ、ぽっと灯った。忘れ物棚の空き缶の中で、電車が近づく音が小さく鳴った。三毛猫がベンチの上で丸くなったまま、耳だけをぴくりと動かした。
+
+　私は日記帳を開いて、今日の分を書いた。
+　人間の言葉で、はっきりと。
+
+「うーまが、待っていると言った。だから、雲の上の駅から、最初の話を持っていく」
+
+　鶴が、ホームの端からこちらを見ていた。
+　首を少し傾げて。
+
+　列車はまだ来ない。けれど、もうすぐ来る。
+　誰かが待っていてくれる場所へ向かう列車は、時刻表がなくても、ちゃんと時間どおりに着くのだ。
+
+　　　　　　　　　　　　　　　　　　　おわり</div>
+      <div class="back-row">
+        <button class="btn ghost" data-go="chima">← Powered by ちーまへ戻る</button>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <dialog class="lightbox" id="lightbox" aria-label="絵の拡大表示">
@@ -1334,7 +1414,7 @@ AI教育係の田中がロボットが椅子に座った部屋に入ってきた
 
 <script>
 (function(){
-  var pages = ["home","programs","stories","story1","story2","story3","story4","story5","chima"];
+  var pages = ["home","programs","stories","story1","story2","story3","story4","story5","chima","chima-story1"];
   function show(id, push){
     if (pages.indexOf(id) === -1) id = "home";
     pages.forEach(function(p){
@@ -1342,7 +1422,7 @@ AI教育係の田中がロボットが椅子に座った部屋に入ってきた
     });
     document.querySelectorAll("nav button[data-go]").forEach(function(b){
       var target = b.getAttribute("data-go");
-      var selected = target === id || (id.indexOf("story") === 0 && target === "stories");
+      var selected = target === id || (id.indexOf("story") === 0 && target === "stories") || (id.indexOf("chima-") === 0 && target === "chima");
       b.setAttribute("aria-selected", selected ? "true" : "false");
     });
     if (push) {
